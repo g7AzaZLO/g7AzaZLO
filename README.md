@@ -12,23 +12,14 @@ CEO and member of G7[team].
 
 
 <p align='center'>
-  <a href="https://g7team.tech/">
-    <img src="https://img.shields.io/badge/website-000000?style=for-the-badge&logo=About.me&logoColor=white"/>
-  </a>
    <a href="https://t.me/Azazloqi">
        <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/>
    </a>
   <a href="https://www.youtube.com/@g7team">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
   </a>
-  <a href="https://g7node.notion.site/G7-team-1fb386cce61747eaa6483dcf639ed0be">
-    <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white"/>
-  </a>
   <a href="g7azazlo">
     <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
-  </a>
-  <a href="https://teletype.g7team.tech/">
-    <img src="https://img.shields.io/badge/Teletype-blue?style=for-the-badge">
   </a>
 <p align='center'>
    📫 How to reach me: <a href='mailto:t-k7n@yandex.com'>t-k7n@yandex.com</a>
