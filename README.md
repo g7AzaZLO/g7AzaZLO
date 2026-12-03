@@ -26,7 +26,7 @@ CEO and member of G7[team].
 </p>
 
 ## 🔑 Key points
-* **Co-founder** and **core developer** of [Ebat'Alert](https://t.me/ebatalertbot) - a social platform for traders with automated agents, real-time analytics, a screener, and composite alerts.
+* **Co-founder** and **core developer** of [Ebat'Alert](https://t.me/ebatalertbot) - a social platform for traders with automated agents, real-time analytics, a screener, and composite alerts. (ARCHIVED)
 * **Creator** of several open-source libraries, including: [web3automatization](), [fastapi_ast_inference](https://github.com/g7AzaZLO/fastapi_ast_inference) and [envschema](https://github.com/g7AzaZLO/envschema)
 * **Author of a Telegram channel** about crypto validators and node infrastructure - [G7](https://t.me/g7team_ru).
 
